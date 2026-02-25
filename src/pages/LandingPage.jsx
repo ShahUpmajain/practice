@@ -1,11 +1,11 @@
 import React from 'react'
 import Button from '../components/Button'
-import Head from '../components/Head'
+// import Head from '../components/Head'
 
 const LandingPage = () => {
   return (
     <div>
-        <Head/>
+        {/* <Head/> */}
         <Button/>
     </div>
   )
